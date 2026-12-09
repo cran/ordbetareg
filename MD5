@@ -1,7 +1,7 @@
-0cdabe42d15e9b7c037cced4e3cf69d5 *DESCRIPTION
+9add657eac093a28f91bbc7e7c247609 *DESCRIPTION
 34e03d4e7726b78bf5066e224a40e78e *LICENSE
 3d49ca53af2486e776126cc9efd35a36 *NAMESPACE
-b1b969fbc5b8b5e08d2bc2b671326024 *NEWS.md
+9743e384d0b359f9905532cdb05bbf38 *NEWS.md
 83021b7d5f8dc6467a02b7fced64b830 *R/calibration.R
 5ce56f254c772261389212200a805041 *R/composition.R
 2b4ba3c269bc0ed3788015879752c88e *R/distribution.R
@@ -22,10 +22,10 @@ edc3271b63ac727edfe5d41c7c0543a0 *R/preparation.R
 56c05c33b296f96ddf750f97a8101251 *data/pew.rda
 d17e3598d1d9294511ffbcb5a8eaf0ae *data/sim_data.rda
 ff901d693faa3d68125c50d528986734 *data/sim_zero_shift.rda
-8f58e57f28cdf1be0f2fb81079b9384c *inst/doc/compositions.html
-3e028c15a3234cda0486f866465d745b *inst/doc/compositions.qmd
-7883b8354b1a3a5ed13ff62c44d50962 *inst/doc/package_introduction.html
-5157a3cc760f6dcbdbb3eccc9484fbca *inst/doc/package_introduction.qmd
+254fba66bf0f939b5f933dbbebd1bc48 *inst/doc/compositions.html
+1154ad95cfd63a016208d70c97e685e2 *inst/doc/compositions.qmd
+c38bf5497d5ea1d51c2d9ad14f733a41 *inst/doc/package_introduction.html
+f421cc05c72d3dae44b19e4a6220411a *inst/doc/package_introduction.qmd
 c66975a4687de1e81ee1115dff6b6a2c *inst/shiny/ordered_dirichlet/R/od_model.R
 727edfc9ef787857c2bd3d2c903ccd11 *inst/shiny/ordered_dirichlet/R/od_plots.R
 9f46e533587cdab5533ce8b234860bd2 *inst/shiny/ordered_dirichlet/about.html
@@ -65,7 +65,9 @@ ed044ce69356b7ea1563e01799c10bde *tests/testthat/test-composition.R
 26767a10746da19ca182a7e52e362bb2 *tests/testthat/test-family.R
 595baf86b2ec5b55b90b23e523aefe5a *tests/testthat/test-multivariate.R
 235073ee08e7001d4a3a305b83adf420 *tests/testthat/test-priors.R
-3e028c15a3234cda0486f866465d745b *vignettes/compositions.qmd
+9c085c1193e7daf145a341ad1d933379 *vignettes/compositions-fig-kelp-epred-plot-1.png
+9f9ca025cb6369811c882d4c9e758686 *vignettes/compositions-fig-kelp-marginal-plot-1.png
+1154ad95cfd63a016208d70c97e685e2 *vignettes/compositions.qmd
 43068476b12e5ecf20bfffbcb4e2b2c2 *vignettes/package_introduction-fig-calibration-1.png
 2e5e7cc9008ff31f85394f6bab525d2e *vignettes/package_introduction-fig-calibration-2.png
 87690b3dda8eb6837dfdac9afdc82916 *vignettes/package_introduction-fig-calibration-3.png
@@ -78,4 +80,4 @@ d6a990cb3bff8e70662bc5b055903247 *vignettes/package_introduction-fig-plot_hk-1.p
 bfd96b2fe285e61747536266bb75582a *vignettes/package_introduction-fig-posterior_epred_ordbeta-1.png
 c3fd258f40942ac0bf84268458ef3213 *vignettes/package_introduction-fig-posterior_epred_ordbeta-2.png
 d983fffd1d48d3a9e73e30d889493481 *vignettes/package_introduction-fig-sim_plot-1.png
-5157a3cc760f6dcbdbb3eccc9484fbca *vignettes/package_introduction.qmd
+f421cc05c72d3dae44b19e4a6220411a *vignettes/package_introduction.qmd

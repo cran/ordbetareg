@@ -1,7 +1,7 @@
 Package: ordbetareg
 Type: Package
 Title: Ordered Beta and Ordered Dirichlet Regression Models with 'brms'
-Version: 1.0
+Version: 1.0.1
 Authors@R: person(
   "Robert", "Kubinec",
   email = "bobkubinec@gmail.com",
@@ -14,6 +14,8 @@ Description: Implements convenience functions for the ordered beta regression mo
    <doi:10.1134/S1995080218030198>. The ordered Dirichlet and 'ZADR' are implemented via a front-end to the R package 'brms', which
    facilitates a range of regression specifications, including hierarchical, dynamic and
    multivariate modeling.
+URL: https://saudiwin.github.io/ordbetareg_pack/,
+        https://github.com/saudiwin/ordbetareg_pack
 BugReports: https://github.com/saudiwin/ordbetareg_pack/issues
 License: MIT + file LICENSE
 Encoding: UTF-8
@@ -31,9 +33,9 @@ VignetteBuilder: quarto
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-12-08 21:43:18 UTC; bob.kubinec
+Packaged: 2026-12-08 23:31:56 UTC; bob.kubinec
 Author: Robert Kubinec [aut, cre] (ORCID:
     <https://orcid.org/0000-0001-6655-4119>)
 Maintainer: Robert Kubinec <bobkubinec@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-12-08 22:40:02 UTC
+Date/Publication: 2026-12-09 18:00:02 UTC
